@@ -153,7 +153,7 @@ Description: "The body of a document exchanged between an EDRS and an MDI CMS fo
 * insert CompositionSectionSlice(cremation-clearance-info, authorizing-agent, 0, 1,  [[Individual authorizing cremation, often next-of-kin]],  [[Individual authorizing cremation, often next-of-kin]], USCoreRelatedPersonProfile)
 * insert CompositionSectionSlice(cremation-clearance-info, embalmed, 0, 1,  [[Was body embalmed?]],  [[Was body embalmed?]], ObservationEmbalmed )
 * insert CompositionSectionSlice(cremation-clearance-info, communicable-disease, 0, 1,  [[Did Decedent have a communicable disease?]],  [[Did Decedent have a communicable disease?]], ObservationCommunicableDisease )
-* insert CompositionSectionSlice(cremation-clearance-info, cause-of-death-certifier, 0, 1,  [[Death Certificate certifier, often attending physician]],  [[Death Certificate certifier, often attending physician]], Certifier )
+* insert CompositionSectionSlice(cremation-clearance-info, cause-of-death-certifier, 0, 1,  [[Death Certificate certifier, often attending physician]],  [[Death Certificate certifier, often attending physician]], PractitionerVitalRecords )
 * insert CompositionSectionSlice(cremation-clearance-info, funeral-home, 0, 1,  [[Funeral home]],  [[Funeral home]], FuneralHome )
 * insert CompositionSectionSlice(cremation-clearance-info, mortician, 0, 1,  [[Mortician]],  [[Mortician]], Mortician )
 * insert CompositionSectionSlice(cremation-clearance-info, crematorium, 0, 1,  [[Crematorium]],  [[Crematorium]], OrganizationCrematorium )
